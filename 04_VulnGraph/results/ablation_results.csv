@@ -1,0 +1,6 @@
+model,direct_weight,reach_weight,depth_weight,spearman_to_full,top3_overlap_with_full
+Full model,0.55,0.7,0.3,1.0,3
+No directness,0,0.7,0.3,0.9833,3
+No cross-profile reach,0.55,0,0.3,0.95,3
+No depth,0.55,0.7,0,0.9833,3
+Only CVSS,0,0,0,0.7667,2
